@@ -104,4 +104,54 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  /* ---------- System Concept feature carousel ---------- */
+  const carousel = document.getElementById('featureCarousel');
+  const track = document.getElementById('featureTrack');
+  const prevBtn = document.getElementById('featurePrev');
+  const nextBtn = document.getElementById('featureNext');
+  const statusEl = document.getElementById('featureCarouselStatus');
+
+  if (carousel && track && prevBtn && nextBtn) {
+    const cards = Array.from(track.children);
+    let currentIndex = 0;
+
+    function getVisibleCount() {
+      const val = parseInt(getComputedStyle(carousel).getPropertyValue('--visible-cards'), 10);
+      return Number.isFinite(val) && val > 0 ? val : 3;
+    }
+
+    function updateCarousel() {
+      const visible = getVisibleCount();
+      const maxIndex = Math.max(0, cards.length - visible);
+      currentIndex = Math.min(Math.max(0, currentIndex), maxIndex);
+
+      const gap = parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap) || 0;
+      const cardWidth = cards[0].getBoundingClientRect().width;
+      const offset = currentIndex * (cardWidth + gap);
+
+      track.style.transform = `translateX(-${offset}px)`;
+      prevBtn.disabled = currentIndex === 0;
+      nextBtn.disabled = currentIndex >= maxIndex;
+
+      if (statusEl) {
+        const start = currentIndex + 1;
+        const end = Math.min(currentIndex + visible, cards.length);
+        statusEl.textContent = `Showing ${start}–${end} of ${cards.length}`;
+      }
+    }
+
+    prevBtn.addEventListener('click', () => {
+      currentIndex -= 1;
+      updateCarousel();
+    });
+
+    nextBtn.addEventListener('click', () => {
+      currentIndex += 1;
+      updateCarousel();
+    });
+
+    window.addEventListener('resize', updateCarousel);
+    updateCarousel();
+  }
 });

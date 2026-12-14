@@ -66,11 +66,7 @@
       </div>
     </div>
     <div class="hero__media reveal">
-      <div class="placeholder placeholder--hero" data-placeholder="PRODUCT SHOT — replace with a clean photo or render of the Puff prototype (cradle + glowing shell + TFT face)">
-        <div class="placeholder__icon">📷</div>
-        <p>Product shot placeholder</p>
-        <small>Add: assets/images/puff-hero.jpg</small>
-      </div>
+      <img src="assets/images/puff-hero.png" alt="Describe the photo here">
     </div>
   </section>
 
@@ -171,36 +167,48 @@
     <h3 class="section__title">A desk companion, not a productivity monitor</h3>
     <p class="section__lede">Puff suggests. You decide. Nothing leaves your desk unless you say so.</p>
 
-    <div class="feature-grid">
-      <div class="feature-card reveal">
-        <div class="feature-card__icon">😴</div>
-        <h4>A face that reads the room</h4>
-        <p>At a natural stopping point — a calendar gap or a lull in activity — Puff's eyes shift from calm to sleepy and it gives one gentle wobble. One cue per pause; no repeats, no alarms.</p>
-        <span class="tag tag--outline">7/15 want cues at a natural stopping point</span>
+    <div class="feature-carousel" id="featureCarousel">
+      <div class="feature-carousel__controls">
+        <span class="feature-carousel__status" id="featureCarouselStatus" aria-live="polite">Showing 1–3 of 5</span>
+        <div class="feature-carousel__arrows">
+          <button type="button" class="carousel-btn" id="featurePrev" aria-label="Previous feature cards" disabled>←</button>
+          <button type="button" class="carousel-btn" id="featureNext" aria-label="Next feature cards">→</button>
+        </div>
       </div>
-      <div class="feature-card reveal">
-        <div class="feature-card__icon">👆</div>
-        <h4>Squeeze to snooze or reset</h4>
-        <p>No app required. A tap snoozes the reminder, a long press toggles Focus Mode (muting breaks entirely), and a rhythmic squeeze triggers Seated Mode — a tactile, at-desk stress reliever.</p>
-        <span class="tag tag--outline">All 5 participants finished their task first</span>
-      </div>
-      <div class="feature-card reveal">
-        <div class="feature-card__icon">🧳</div>
-        <h4>Physical break, optional carry</h4>
-        <p>Lifting Puff from its home cradle starts the break timer. Carrying it to a break station is optional — Seated Mode covers breaks taken without leaving the desk.</p>
-        <span class="tag tag--outline">Carrying was split across participants</span>
-      </div>
-      <div class="feature-card reveal">
-        <div class="feature-card__icon">🤝</div>
-        <h4>Break together, privately</h4>
-        <p>Docking beside a teammate's Puff makes both glow — a quiet, opt-in invitation to chat. It's visible only to the two of you; nothing is sent to managers or shown on a leaderboard.</p>
-        <span class="tag tag--outline">5/5 rejected broadcasting breaks</span>
-      </div>
-      <div class="feature-card reveal">
-        <div class="feature-card__icon">🏅</div>
-        <h4>Private rewards &amp; paired streaks</h4>
-        <p>Every completed break stamps a personal "Office Passport" and updates a private weekly streak. Rewards mix customization, accessories, and Puff's own changing mood — never a public leaderboard.</p>
-        <span class="tag tag--outline">Participants were motivated in different ways</span>
+
+      <div class="feature-carousel__viewport">
+        <div class="feature-grid" id="featureTrack">
+          <div class="feature-card reveal">
+            <div class="feature-card__icon">😴</div>
+            <h4>A face that reads the room</h4>
+            <p>At a natural stopping point — a calendar gap or a lull in activity — Puff's eyes shift from calm to sleepy and it gives one gentle wobble. One cue per pause; no repeats, no alarms.</p>
+            <span class="tag tag--outline">7/15 want cues at a natural stopping point</span>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-card__icon">👆</div>
+            <h4>Squeeze to snooze or reset</h4>
+            <p>No app required. A tap snoozes the reminder, a long press toggles Focus Mode (muting breaks entirely), and a rhythmic squeeze triggers Seated Mode — a tactile, at-desk stress reliever.</p>
+            <span class="tag tag--outline">All 5 participants finished their task first</span>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-card__icon">🧳</div>
+            <h4>Physical break, optional carry</h4>
+            <p>Lifting Puff from its home cradle starts the break timer. Carrying it to a break station is optional — Seated Mode covers breaks taken without leaving the desk.</p>
+            <span class="tag tag--outline">Carrying was split across participants</span>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-card__icon">🤝</div>
+            <h4>Break together, privately</h4>
+            <p>Docking beside a teammate's Puff makes both glow — a quiet, opt-in invitation to chat. It's visible only to the two of you; nothing is sent to managers or shown on a leaderboard.</p>
+            <span class="tag tag--outline">5/5 rejected broadcasting breaks</span>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-card__icon">🏅</div>
+            <h4>Private rewards &amp; paired streaks</h4>
+            <p>Every completed break stamps a personal "Office Passport" and updates a private weekly streak. Rewards mix customization, accessories, and Puff's own changing mood — never a public leaderboard.</p>
+            <span class="tag tag--outline">Participants were motivated in different ways</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -212,10 +220,15 @@
     <p class="section__lede">Our Milestone 4 live demo walks through a full workday with Rachel, a project manager using Puff.</p>
 
     <div class="video-wrap reveal">
-      <div class="placeholder placeholder--video" data-placeholder="DEMO VIDEO — replace with your recorded or edited walkthrough video">
-        <div class="placeholder__icon">▶</div>
-        <p>Demo video placeholder</p>
-        <small>Add: assets/video/puff-demo.mp4 — then swap the &lt;div&gt; below for a real &lt;video&gt; tag (see README)</small>
+      <div class="video-responsive">
+        <iframe
+          src="https://www.youtube.com/embed/X6USagmcbjU"
+          title="Puff Milestone 4 Live Demo"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
       </div>
     </div>
 
@@ -390,13 +403,14 @@
       <div class="appendix-card reveal">
         <h4>Milestone reports</h4>
         <ul class="link-list">
-          <li><a href="docs/milestone-1.pdf">Milestone 1 — Concept &amp; Domain Selection <em>(add file — see note below)</em></a></li>
-          <li><a href="docs/milestone-2.pdf">Milestone 2 — Formative Study <em>(add file — see note below)</em></a></li>
-          <li><a href="docs/milestone-3.pdf">Milestone 3 — User Enactments &amp; System Proposal</a></li>
-          <li><a href="docs/milestone-4.pdf">Milestone 4 — Prototype, Presentation &amp; Final Demo</a></li>
-          <li><a href="docs/m4-live-demo-script.pdf">Milestone 4 — Live Demonstration Script</a></li>
+          <li><a href="docs/[M1]-Concept-Proposal-Documentation.pdf">[M1] Concept Proposal Documentation</a></li>
+          <li><a href="docs/[M2]-Research-Proposal-Diary-Study.pdf">[M2] Research Proposal: Diary Study</a></li>
+          <li><a href="docs/[M2]-Research-Proposal-Survey.pdf">[M2] Research Proposal: Survey</a></li>
+          <li><a href="docs/[M2]-Analysis-Report-and-Presentation.pdf">[M2] Analysis, Report, and Presentation</a></li>
+          <li><a href="docs/[M3]-Experience-Prototyping-Results-&-Demo-Plans.pdf">[M3] Experience Prototyping Results &amp; Demo Plans</a></li>
+          <li><a href="docs/[M4]-Prototype-Presentation-and-Final-Demo.pdf">[M4] Prototype, Presentation &amp; Final Demo</a></li>
+          <li><a href="docs/[M4]-Demo-Script.pdf">[M4] Live Demo Script</a></li>
         </ul>
-        <p class="caption">Milestone 3 &amp; 4 reports and the M4 demo script are already included in <code>docs/</code>. Add your Milestone 1 and 2 PDFs to the same folder with the filenames <code>milestone-1.pdf</code> and <code>milestone-2.pdf</code> and those links will work automatically.</p>
       </div>
       <div class="appendix-card reveal">
         <h4>High-level architecture diagram</h4>
@@ -406,32 +420,342 @@
       <div class="appendix-card appendix-card--wide reveal">
         <h4>Milestone 4 code</h4>
         <p>Microcontroller logic for Puff's five-state loop (Working → Ready for Pause → Invitation → Break in Progress → Return), driving the TFT eye states and wobble/light cues from the mechanical key-switch input. Replace this block with your actual firmware/sketch.</p>
-        <pre class="code-block"><code>// puff_state_machine.ino — placeholder
-// Replace with your real Milestone 4 microcontroller code.
+        <details class="code-toggle">
+          <summary class="code-toggle__btn">
+            <span class="code-toggle__label-closed">Show firmware code</span>
+            <span class="code-toggle__label-open">Hide firmware code</span>
+          </summary>
+          <pre class="code-block"><code>
+/*
+* Project Puff Code v. 1.0
+* Author: Khadija Tahir, Team 9
+* Date: Dec 8, 2026
+* For comprehensive documentation and examples, please visit:
+* https://docs.particle.io/firmware/best-practices/firmware-template/
+*/
 
-enum PuffState { WORKING, READY_FOR_PAUSE, INVITATION, BREAK_IN_PROGRESS, RETURNING };
-PuffState state = WORKING;
+// Include Particle Device OS APIs
+#include "Particle.h"
+#include "Adafruit_ST7735.h"   // TFT screen
+#include "neopixel.h"          // NeoPixel ring
 
+// Let Device OS manage the connection to the Particle Cloud
+SYSTEM_MODE(AUTOMATIC);
+
+// Run the application and system concurrently in separate threads
+SYSTEM_THREAD(ENABLED);
+
+// Show system, cloud connectivity, and application logs over USB
+// View logs with CLI using 'particle serial monitor --follow'
+SerialLogHandler logHandler(LOG_LEVEL_INFO);
+
+// ---------- Pins ----------
+#define TFT_CS  S3
+#define TFT_RST D0
+#define TFT_DC  D1
+
+#define PIXEL_PIN   SPI1
+#define PIXEL_COUNT 12
+#define PIXEL_TYPE  WS2812
+
+// ---------- Colors for the screen (16-bit) ----------
+// Turns normal RGB (0-255) into the screen's 565 color format
+#define RGB565(r, g, b) ((((r) & 0xF8) << 8) | (((g) & 0xFC) << 3) | ((b) >> 3))
+
+#define BG_COLOR    RGB565(255, 255, 255)   // white background (like the paper face cards)
+#define FACE_COLOR  RGB565(0, 0, 0)         // black eyes, nose and mouth
+#define BLUSH_COLOR RGB565(255, 170, 190)   // pink cheeks for the Warm (docked) face
+
+// ---------- Face layout (screen is 128 x 128) ----------
+#define EYE_L_X 40
+#define EYE_R_X 88
+#define EYE_Y   52
+
+// ---------- Objects ----------
+Adafruit_ST7735 display(TFT_CS, TFT_DC, TFT_RST);
+Adafruit_NeoPixel ring(PIXEL_COUNT, PIXEL_PIN, PIXEL_TYPE);
+
+// ---------- States ----------
+// Each state = one face + one light. All are triggered from the Wizard of Oz webpage.
+enum PuffState { AWAKE, FOCUS, RESTLESS, SNOOZE, ASKING, SEATED, DOCKED };
+#define NUM_STATES 7
+PuffState currentState = AWAKE;
+
+// Light settings for each state: color, min/max level (0-255), breathing speed
+struct LightStyle {
+  uint8_t r, g, b;
+  uint8_t minLevel, maxLevel;
+  unsigned long period;   // ms for one breath; 0 = steady
+};
+
+// Same order as the PuffState list above
+LightStyle lightFor[NUM_STATES] = {
+  {  40, 220, 140,  40,  40,    0 },   // AWAKE    mint, steady
+  { 150,  80, 255,  25,  25,    0 },   // FOCUS    lavender, steady
+  { 255, 110,   0,  10,  70, 4000 },   // RESTLESS amber, slow breathing
+  {  40, 220, 140,  15,  15,    0 },   // SNOOZE   dim mint, steady (no pulsing)
+  {   0, 255,  40,  20, 120, 1500 },   // ASKING   green, gentle pulse
+  {  40, 120, 255,  10,  80, 5000 },   // SEATED   soft blue, slow calming breath
+  { 255, 120,  50,  40,  90, 3000 },   // DOCKED   warm peach glow
+};
+
+// ---------- Timers ----------
+unsigned long lastLightUpdate = 0;
+int lastLevel = -1;               // last brightness sent to the ring
+int lastLightState = -1;          // last state sent to the ring
+unsigned long nextBlinkAt = 0;
+unsigned long blinkEndsAt = 0;
+bool isBlinking = false;
+
+bool cycleMode = false;          // auto-play states for testing
+unsigned long nextCycleAt = 0;
+#define CYCLE_TIME 5000          // ms per state in cycle mode
+
+// ---------- Function declarations ----------
+int setFace(String face);
+void applyState(PuffState s);
+void updateLight();
+void updateBlink();
+
+void drawFace(PuffState s);
+void drawCalm();
+void drawHalfClosed();
+void drawHopeful();
+void drawHappy();
+void drawWarm();
+
+void calmEye(int cx, int cy);
+void halfClosedEye(int cx, int cy);
+void clearEyes();
+void arc(int cx, int cy, int r, int thick, bool topHalf, uint16_t color);
+void pulseHaptic();
+
+// setup() runs once, when the device is first turned on
+void setup() {
+  display.initR(INITR_144GREENTAB);   // start the 1.44" screen
+  // display.setRotation(2);          // uncomment if the face is upside down
+  display.fillScreen(BG_COLOR);
+
+  ring.begin();                    // start the NeoPixel ring
+  ring.setBrightness(255);         // colors are scaled in updateLight() instead
+  ring.show();
+
+  Particle.function("face", setFace);   // called from the Wizard of Oz webpage (app.js)
+
+  applyState(AWAKE);
+  Log.info("Puff ready");
+}
+
+// loop() runs over and over again, as quickly as it can execute.
 void loop() {
-  bool shortTap   = readKeyswitch(TAP);
-  bool longHold   = readKeyswitch(HOLD);
-  bool rhythmic   = readKeyswitch(RHYTHM);
-  bool calendarGap = checkSimulatedCalendar(); // Wizard-of-Oz trigger in M4 demo
+  updateLight();   // steady or breathing light
+  updateBlink();   // blinking in the Awake and Snooze faces
 
-  switch (state) {
-    case WORKING:
-      if (longHold) setFocusMode(true);
-      if (calendarGap) { state = READY_FOR_PAUSE; showEyes(SLEEPY); wobble(); }
-      break;
-    case READY_FOR_PAUSE:
-      if (shortTap) { state = WORKING; snoozeTimer(); }
-      else if (liftedFromCradle()) { state = BREAK_IN_PROGRESS; startBreakTimer(); }
-      break;
-    // ...INVITATION, BREAK_IN_PROGRESS, RETURNING states continue similarly
+  // cycle mode: switch to the next state every few seconds (for testing)
+  if (cycleMode && millis() > nextCycleAt) {
+    applyState((PuffState)((currentState + 1) % NUM_STATES));
+    nextCycleAt = millis() + CYCLE_TIME;
   }
-}</code></pre>
+}
+
+// =====================================================
+// Cloud function: called from the Wizard of Oz webpage
+// One call changes the face AND the light together
+// =====================================================
+int setFace(String face) {
+  face.toLowerCase();
+  face.trim();
+
+  if (face == "cycle") {           // auto-play all states (for testing)
+    cycleMode = true;
+    nextCycleAt = millis() + CYCLE_TIME;
+    return 0;
+  }
+
+  cycleMode = false;
+  if      (face == "awake")    applyState(AWAKE);      // Calm face, blinking + mint
+  else if (face == "focus")    applyState(FOCUS);      // Calm face, no blinking + lavender
+  else if (face == "restless") applyState(RESTLESS);   // Half-closed face + amber breathing
+  else if (face == "snooze")   applyState(SNOOZE);     // Calm face, blinks + dim mint, no pulsing
+  else if (face == "asking")   applyState(ASKING);     // Hopeful face + green pulse
+  else if (face == "seated")   applyState(SEATED);     // Happy ^ ^ face + soft blue breathing
+  else if (face == "docked")   applyState(DOCKED);     // Warm face + peach glow
+  else return -1;                  // unknown word
+
+  return 0;
+}
+
+void applyState(PuffState s) {
+  currentState = s;
+  isBlinking = false;
+  drawFace(s);
+  lastLightUpdate = 0;           // update the light right away
+  lastLevel = -1;
+
+  if (s == SNOOZE) nextBlinkAt = millis() + 300;   // quick blink so the user sees the snooze worked
+  else             nextBlinkAt = millis() + random(3000, 6000);
+
+  if (s == ASKING) pulseHaptic();
+  Log.info("State: %d", s);
+}
+
+// =====================================================
+// Light (NeoPixel ring)
+// =====================================================
+void updateLight() {
+  if (millis() - lastLightUpdate < 30) return;   // about 30 updates per second
+  lastLightUpdate = millis();
+
+  LightStyle L = lightFor[currentState];
+  int level = L.minLevel;
+
+  if (L.period > 0) {
+    // smooth in-and-out breathing between minLevel and maxLevel
+    float phase = (millis() % L.period) / (float)L.period;
+    float wave = 0.5 - 0.5 * cos(phase * 2 * M_PI);
+    level = L.minLevel + (L.maxLevel - L.minLevel) * wave;
+  }
+
+  // only send new colors when something changed (steady states send once)
+  if (level == lastLevel && currentState == lastLightState) return;
+  lastLevel = level;
+  lastLightState = currentState;
+
+  for (int i = 0; i < ring.numPixels(); i++) {
+    ring.setPixelColor(i, L.r * level / 255, L.g * level / 255, L.b * level / 255);
+  }
+  ring.show();
+}
+
+// =====================================================
+// Blink (only in the Awake and Snooze states; Focus stays still)
+// =====================================================
+void updateBlink() {
+  if (currentState != AWAKE && currentState != SNOOZE) return;
+
+  if (!isBlinking && millis() > nextBlinkAt) {
+    clearEyes();
+    halfClosedEye(EYE_L_X, EYE_Y);
+    halfClosedEye(EYE_R_X, EYE_Y);
+    isBlinking = true;
+    blinkEndsAt = millis() + 180;
+  }
+
+  if (isBlinking && millis() > blinkEndsAt) {
+    clearEyes();
+    calmEye(EYE_L_X, EYE_Y);
+    calmEye(EYE_R_X, EYE_Y);
+    isBlinking = false;
+    nextBlinkAt = millis() + random(3000, 6000);
+  }
+}
+
+// =====================================================
+// Faces (based on the Puff face cards)
+// Draw order matters: arcs first, then eyes, then nose and shine.
+// =====================================================
+void drawFace(PuffState s) {
+  display.fillScreen(BG_COLOR);
+  if      (s == AWAKE || s == FOCUS || s == SNOOZE) drawCalm();
+  else if (s == RESTLESS) drawHalfClosed();
+  else if (s == ASKING)   drawHopeful();
+  else if (s == SEATED)   drawHappy();
+  else                    drawWarm();     // DOCKED
+}
+
+// Calm: round eyes with a shine, small nose, small smile
+void drawCalm() {
+  arc(64, 80, 12, 3, false, FACE_COLOR);   // smile
+  calmEye(EYE_L_X, EYE_Y);
+  calmEye(EYE_R_X, EYE_Y);
+  display.fillCircle(64, 72, 2, FACE_COLOR); // nose
+}
+
+// Half-closed: flat lid over a half-round eye, small smile
+void drawHalfClosed() {
+  arc(64, 80, 12, 3, false, FACE_COLOR);   // smile
+  halfClosedEye(EYE_L_X, EYE_Y);
+  halfClosedEye(EYE_R_X, EYE_Y);
+  display.fillCircle(64, 72, 2, FACE_COLOR);
+}
+
+// Hopeful: raised brows, bigger eyes with two shines, small smile
+void drawHopeful() {
+  int eyes[2] = { EYE_L_X, EYE_R_X };
+  for (int i = 0; i < 2; i++) {
+    int cx = eyes[i];
+    arc(cx, EYE_Y - 12, 16, 3, true, FACE_COLOR);            // brow ring...
+    display.fillRect(cx - 17, EYE_Y - 22, 35, 12, BG_COLOR); // ...keep only its top
+  }
+  arc(64, 84, 10, 3, false, FACE_COLOR);   // smile
+
+  for (int i = 0; i < 2; i++) {
+    int cx = eyes[i];
+    display.fillCircle(cx, EYE_Y, 17, FACE_COLOR);          // eye
+    display.fillCircle(cx + 6, EYE_Y - 6, 6, BG_COLOR);     // big shine
+    display.fillCircle(cx - 7, EYE_Y + 7, 2, BG_COLOR);     // small shine
+  }
+  display.fillCircle(64, 76, 2, FACE_COLOR);
+}
+
+// Happy (Seated mode): closed ^ ^ eyes, bigger smile
+void drawHappy() {
+  arc(64, 80, 14, 3, false, FACE_COLOR);              // bigger smile
+  arc(EYE_L_X, EYE_Y + 6, 13, 4, true, FACE_COLOR);  // ^ eye
+  arc(EYE_R_X, EYE_Y + 6, 13, 4, true, FACE_COLOR);  // ^ eye
+  display.fillCircle(64, 72, 2, FACE_COLOR);         // nose
+}
+
+// Warm (Docked at break station): round eyes, pink cheeks, open smile
+void drawWarm() {
+  // open smile: filled half circle
+  display.fillCircle(64, 82, 12, FACE_COLOR);
+  display.fillRect(64 - 13, 82 - 13, 27, 13, BG_COLOR);
+
+  calmEye(EYE_L_X, EYE_Y);
+  calmEye(EYE_R_X, EYE_Y);
+
+  // pink cheeks
+  display.fillRoundRect(EYE_L_X - 18, EYE_Y + 18, 18, 8, 4, BLUSH_COLOR);
+  display.fillRoundRect(EYE_R_X,      EYE_Y + 18, 18, 8, 4, BLUSH_COLOR);
+
+  display.fillCircle(64, 72, 2, FACE_COLOR);         // nose
+}
+
+// ---------- Eye helpers ----------
+void calmEye(int cx, int cy) {
+  display.fillCircle(cx, cy, 14, FACE_COLOR);
+  display.fillCircle(cx + 5, cy - 5, 4, BG_COLOR);   // shine
+}
+
+void halfClosedEye(int cx, int cy) {
+  display.fillCircle(cx, cy, 15, FACE_COLOR);
+  display.fillRect(cx - 16, cy - 16, 33, 16, BG_COLOR);   // hide top half
+  display.fillRect(cx - 19, cy - 2, 38, 4, FACE_COLOR);   // lid line
+}
+
+// Clears only the eye area, so blinking doesn't flicker the whole screen
+void clearEyes() {
+  display.fillRect(EYE_L_X - 20, EYE_Y - 20, 40, 40, BG_COLOR);
+  display.fillRect(EYE_R_X - 20, EYE_Y - 20, 40, 40, BG_COLOR);
+}
+
+// Thick half-circle line. topHalf = true draws an "n" shape, false draws a "u" shape.
+// Note: it fills the inside with the background color, so draw arcs before other features.
+void arc(int cx, int cy, int r, int thick, bool topHalf, uint16_t color) {
+  display.fillCircle(cx, cy, r, color);
+  display.fillCircle(cx, cy, r - thick, BG_COLOR);
+  if (topHalf) display.fillRect(cx - r - 1, cy + 1, 2 * r + 3, r + 1, BG_COLOR);
+  else         display.fillRect(cx - r - 1, cy - r - 1, 2 * r + 3, r + 1, BG_COLOR);
+}
+
+// ---------- Vibration (later) ----------
+void pulseHaptic() {
+  // Placeholder: add the vibration motor here later
+}
+</code></pre>
+        </details>
       </div>
-    </div>
   </section>
 
 </main>
