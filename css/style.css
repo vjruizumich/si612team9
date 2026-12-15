@@ -800,6 +800,9 @@ ul { padding-left: 1.2em; }
 }
 
 @media (max-width: 860px) {
+  .sidebar__brand {
+    display: none;
+  }
   .sidebar {
     top: 60px;
     left: 0;
@@ -807,6 +810,7 @@ ul { padding-left: 1.2em; }
     height: calc(100dvh - 60px);
     min-height: calc(100vh - 60px);
     width: 260px;
+    padding-top: 1.2rem;
     overflow-y: auto;
     transform: translateX(-105%);
     visibility: hidden;
