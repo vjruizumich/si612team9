@@ -16,7 +16,10 @@
 
 <!-- Mobile top bar -->
 <header class="mobile-bar">
-  <span class="mobile-bar__logo">🧡 Puff</span>
+  <a href="#home" class="mobile-bar__logo">
+    <span class="sidebar__dot" aria-hidden="true"></span>
+    <span>Puff</span>
+  </a>
   <button class="mobile-bar__toggle" id="navToggle" aria-label="Open navigation" aria-expanded="false">
     <span></span><span></span><span></span>
   </button>
@@ -54,8 +57,8 @@
     <div class="hero__text reveal">
       <p class="eyebrow">Final Report · Case Study</p>
       <h1>Puff</h1>
-      <p class="hero__tagline">A silent desk companion that helps you take better-timed breaks — right on your desk.</p>
-      <p class="hero__value">Puff doesn't tell you when to stop working. It notices a natural pause, offers a quiet nudge through expressive eyes, light, and a gentle wobble, and then lets <em>you</em> decide. No screens, no broadcasts, no manager dashboards — just a calmer way to remember to breathe.</p>
+      <p class="hero__tagline">A silent desk companion that helps you take better-timed breaks, <strong>right on your desk.</strong></p>
+      <p class="hero__value">Puff doesn't tell you when to stop working. It notices a natural pause, offers a quiet nudge through expressive eyes, light, and a gentle wobble, and then lets <em>you</em> decide. No screens, no broadcasts, no manager dashboards, just a calmer way to remember to breathe.</p>
       <div class="hero__ctas">
         <a href="#motivation" class="btn btn--primary">Read the case study</a>
         <a href="#video" class="btn btn--ghost">Watch the demo</a>
@@ -75,7 +78,7 @@
     <h3 class="section__title">Breaks are broken at work</h3>
     <p class="section__lede">Not more reminders. <strong>Better-timed ones.</strong></p>
 
-    <p>Across an online survey and a week-long diary study with full-time hybrid and in-person corporate workers, we found that mental fatigue — not the physical office layout — was the real barrier to a good workday. Reminder fatigue compounded the problem: existing break prompts arrive at the wrong moment and get lost in a flood of other notifications.</p>
+    <p>Across an online survey and a week-long diary study with full-time hybrid and in-person corporate workers, we found that mental fatigue, not the physical office layout, was the real barrier to a good workday. Reminder fatigue compounded the problem: existing break prompts arrive at the wrong moment and get lost in a flood of other notifications.</p>
 
     <div class="stat-row">
       <div class="stat-card reveal">
@@ -148,16 +151,16 @@
     </div>
 
     <h4 class="sub-title">Experience prototype: user enactment results</h4>
-    <p>We used <em>speed dating with user enactments</em> (Davidoff et al., 2007) to test reactions to Puff before committing to a build — five enactments spanning different lifecycle stages, proactivity levels, and needs (breaks, focus, social, rewards). A researcher played Puff's part openly with a squishy lamp prototype, paper face cards, and manual nudges to simulate movement.</p>
+    <p>We used <em>speed dating with user enactments</em> (Davidoff et al., 2007) to test reactions to Puff before committing to a build, five enactments spanning different lifecycle stages, proactivity levels, and needs (breaks, focus, social, rewards). A researcher played Puff's part openly with a squishy lamp prototype, paper face cards, and manual nudges to simulate movement.</p>
 
     <div class="insight-grid">
-      <div class="insight-card reveal"><span class="insight-check">✓</span><h5>The squish was the break</h5><p>3 of 5 participants squeezed the prototype to unwind — the soft, squishy form became a stress-relief activity in its own right, not just an input.</p></div>
+      <div class="insight-card reveal"><span class="insight-check">✓</span><h5>The squish was the break</h5><p>3 of 5 participants squeezed the prototype to unwind, the soft, squishy form became a stress-relief activity in its own right, not just an input.</p></div>
       <div class="insight-card reveal"><span class="insight-check">✓</span><h5>Motion beats color</h5><p>Movement was the cue noticed first in every single session; the lamp's uncontrolled color-cycling was called "annoying" and easy to tune out.</p></div>
       <div class="insight-card reveal"><span class="insight-check">✓</span><h5>Together, never watched</h5><p>Social docking got consistently positive reactions, but all 5 participants rejected any broadcasting of their break activity to managers or teammates.</p></div>
       <div class="insight-card reveal"><span class="insight-check">✓</span><h5>They want the final say</h5><p>All 5 participants said they would finish their current task before responding to Puff, regardless of how the break was timed or suggested.</p></div>
     </div>
 
-    <blockquote class="pull-quote">"I will play Puff's part" — the researcher ran each session as an open, undisguised Wizard-of-Oz study, moving and shaking a squishy lamp prototype and swapping paper face cards to simulate Puff's calm, sleepy, hopeful, and rested expressions.</blockquote>
+    <blockquote class="pull-quote">"I will play Puff's part" The researcher ran each session as an open, undisguised Wizard-of-Oz study, moving and shaking a squishy lamp prototype and swapping paper face cards to simulate Puff's calm, sleepy, hopeful, and rested expressions.</blockquote>
   </section>
 
   <!-- ============ SYSTEM CONCEPT ============ -->
@@ -172,31 +175,31 @@
           <div class="feature-card reveal">
             <div class="feature-card__icon">😴</div>
             <h4>A face that reads the room</h4>
-            <p>At a natural stopping point — a calendar gap or a lull in activity — Puff's eyes shift from calm to sleepy and it gives one gentle wobble. One cue per pause; no repeats, no alarms.</p>
+            <p>At a natural stopping point, a calendar gap or a lull in activity, Puff's eyes shift from calm to sleepy and it gives one gentle wobble. One cue per pause; no repeats, no alarms.</p>
             <span class="tag tag--outline">7/15 want cues at a natural stopping point</span>
           </div>
           <div class="feature-card reveal">
             <div class="feature-card__icon">👆</div>
             <h4>Squeeze to snooze or reset</h4>
-            <p>No app required. A tap snoozes the reminder, a long press toggles Focus Mode (muting breaks entirely), and a rhythmic squeeze triggers Seated Mode — a tactile, at-desk stress reliever.</p>
+            <p>No app required. A tap snoozes the reminder, a long press toggles Focus Mode (muting breaks entirely), and a rhythmic squeeze triggers Seated Mode, a tactile, at-desk stress reliever.</p>
             <span class="tag tag--outline">All 5 participants finished their task first</span>
           </div>
           <div class="feature-card reveal">
             <div class="feature-card__icon">🧳</div>
             <h4>Physical break, optional carry</h4>
-            <p>Lifting Puff from its home cradle starts the break timer. Carrying it to a break station is optional — Seated Mode covers breaks taken without leaving the desk.</p>
+            <p>Lifting Puff from its home cradle starts the break timer. Carrying it to a break station is optional, Seated Mode covers breaks taken without leaving the desk.</p>
             <span class="tag tag--outline">Carrying was split across participants</span>
           </div>
           <div class="feature-card reveal">
             <div class="feature-card__icon">🤝</div>
             <h4>Break together, privately</h4>
-            <p>Docking beside a teammate's Puff makes both glow — a quiet, opt-in invitation to chat. It's visible only to the two of you; nothing is sent to managers or shown on a leaderboard.</p>
+            <p>Docking beside a teammate's Puff makes both glow, a quiet, opt-in invitation to chat. It's visible only to the two of you; nothing is sent to managers or shown on a leaderboard.</p>
             <span class="tag tag--outline">5/5 rejected broadcasting breaks</span>
           </div>
           <div class="feature-card reveal">
             <div class="feature-card__icon">🏅</div>
             <h4>Private rewards &amp; paired streaks</h4>
-            <p>Every completed break stamps a personal "Office Passport" and updates a private weekly streak. Rewards mix customization, accessories, and Puff's own changing mood — never a public leaderboard.</p>
+            <p>Every completed break stamps a personal "Office Passport" and updates a private weekly streak. Rewards mix customization, accessories, and Puff's own changing mood, never a public leaderboard.</p>
             <span class="tag tag--outline">Participants were motivated in different ways</span>
           </div>
         </div>
@@ -233,7 +236,7 @@
     <div class="scene-list">
       <div class="scene reveal"><span class="scene__num">1</span><div><h5>Focus Mode &amp; fatigue detection</h5><p>Press-and-hold mutes break reminders. When focus ends, Puff's eyes turn sleepy with a gentle wobble.</p></div></div>
       <div class="scene reveal"><span class="scene__num">2</span><div><h5>Snooze &amp; seated reset</h5><p>One tap snoozes the prompt; a rhythmic squeeze triggers a tactile, at-desk stress reliever.</p></div></div>
-      <div class="scene reveal"><span class="scene__num">3</span><div><h5>Physical break &amp; social docking</h5><p>Lifting Puff starts the break timer. Docking beside a teammate's Puff glows for both — privately.</p></div></div>
+      <div class="scene reveal"><span class="scene__num">3</span><div><h5>Physical break &amp; social docking</h5><p>Lifting Puff starts the break timer. Docking beside a teammate's Puff glows for both, privately.</p></div></div>
       <div class="scene reveal"><span class="scene__num">4</span><div><h5>Return &amp; private progress</h5><p>Returning Puff logs the break to a private Office Passport. Nothing is shared with managers.</p></div></div>
     </div>
   </section>
@@ -262,11 +265,11 @@
     <div class="component-list">
       <div class="component reveal">
         <h5>Cardboard shell + push-down head</h5>
-        <p>A layered cardstock body with a floating top cap over a mechanical keyboard switch — giving a distinct tactile click for snooze (tap), focus toggle (hold), and seated-mode fidgeting (rhythmic press).</p>
+        <p>A layered cardstock body with a floating top cap over a mechanical keyboard switch, giving a distinct tactile click for snooze (tap), focus toggle (hold), and seated-mode fidgeting (rhythmic press).</p>
       </div>
       <div class="component reveal">
         <h5>Expressive TFT eye display</h5>
-        <p>A small screen behind a front cutout renders animated eyes: calm blinking, droopy/restless, hopeful asking, and dimmed sleeping — deliberately avoiding text or numeric alerts.</p>
+        <p>A small screen behind a front cutout renders animated eyes: calm blinking, droopy/restless, hopeful asking, and dimmed sleeping, deliberately avoiding text or numeric alerts.</p>
       </div>
       <div class="component reveal">
         <h5>Desk cradle + break-station dock</h5>
@@ -285,7 +288,7 @@
   <section id="proposal" class="section">
     <h2 class="section__kicker">06 · Ideal System Proposal</h2>
     <h3 class="section__title">What Puff could be, fully realized</h3>
-    <p class="section__lede">A desk companion, buildable by 2031, that cues restorative breaks with light and expression — never notifications.</p>
+    <p class="section__lede">A desk companion, buildable by 2031, that cues restorative breaks with light and expression, never notifications.</p>
 
     <div class="timeline">
       <div class="timeline__item reveal">
@@ -303,7 +306,7 @@
     </div>
 
     <h4 class="sub-title">How Puff works</h4>
-    <p>Every part in our components table is common in consumer devices today, so a working version is realistic with off-the-shelf sensors and a small companion app. Calendar times pass from the user's own phone or laptop to Puff over Bluetooth LE, and break history stays on the device — no cloud account, ever.</p>
+    <p>Every part in our components table is common in consumer devices today, so a working version is realistic with off-the-shelf sensors and a small companion app. Calendar times pass from the user's own phone or laptop to Puff over Bluetooth LE, and break history stays on the device, no cloud account, ever.</p>
 
     <div class="diagram-wrap reveal">
       <img
@@ -322,15 +325,15 @@
     <div class="reflection-grid">
       <div class="reflection-card reveal">
         <h4>Limitations</h4>
-        <p>Our cardboard prototype could not simulate controlled lighting or real haptic feedback — the wobble was a manual nudge and the shell was rigid cardstock rather than a soft, squeezable silicone skin. That means we still don't know how a real haptic pulse compares to the wobble, or whether a steady (non-color-cycling) light actually helps versus just adding visual noise. Calendar and biometric triggers were also simulated via a hidden Wizard-of-Oz panel rather than live API integration.</p>
+        <p>Our cardboard prototype could not simulate controlled lighting or real haptic feedback, the wobble was a manual nudge and the shell was rigid cardstock rather than a soft, squeezable silicone skin. That means we still don't know how a real haptic pulse compares to the wobble, or whether a steady (non-color-cycling) light actually helps versus just adding visual noise. Calendar and biometric triggers were also simulated via a hidden Wizard-of-Oz panel rather than live API integration.</p>
       </div>
       <div class="reflection-card reveal">
         <h4>Next steps</h4>
-        <p>Our immediate next step is a higher-fidelity prototype with real pressure-sensitive silicone, an actual eccentric motor for the wobble, and a working calendar/Bluetooth link — so we can test squeeze-to-snooze and natural-pause detection with real inputs instead of a facilitator standing in for the hardware. We'd also want to pilot the social-docking feature with real coworker pairs over a full week, rather than a single staged session.</p>
+        <p>Our immediate next step is a higher-fidelity prototype with real pressure-sensitive silicone, an actual eccentric motor for the wobble, and a working calendar/Bluetooth link, so we can test squeeze-to-snooze and natural-pause detection with real inputs instead of a facilitator standing in for the hardware. We'd also want to pilot the social-docking feature with real coworker pairs over a full week, rather than a single staged session.</p>
       </div>
       <div class="reflection-card reveal">
         <h4>New insights from prototyping</h4>
-        <p>Building and demoing the prototype surfaced something our earlier research hadn't: the tactile click of the push-down head and the TFT eye animation together created a stronger sense of "character" than either did alone — people responded to Puff as a small creature, not a gadget. We also learned that staging two physical stations (desk + break dock) made the behavior-change story click for observers far faster than describing it could.</p>
+        <p>Building and demoing the prototype surfaced something our earlier research hadn't: the tactile click of the push-down head and the TFT eye animation together created a stronger sense of "character" than either did alone, people responded to Puff as a small creature, not a gadget. We also learned that staging two physical stations (desk + break dock) made the behavior-change story click for observers far faster than describing it could.</p>
       </div>
     </div>
   </section>
@@ -340,7 +343,7 @@
     <h2 class="section__kicker">Required · DEI</h2>
     <h3 class="section__title">Accessibility: who would run into barriers?</h3>
 
-    <p>If our next milestone focused on accessibility, several groups of users would hit real friction with Puff as currently designed. <strong>Blind and low-vision users</strong> would not be able to perceive Puff's core cue — a shift in a small TFT character's eye expression — since it depends entirely on being able to see subtle facial detail at close range. <strong>Deaf and hard-of-hearing users</strong> are less affected by the device itself (Puff is intentionally silent), but would miss any companion-app audio cues we might add later. <strong>Users with limited hand or finger mobility or dexterity</strong> (e.g., arthritis, tremor, limb difference) could struggle with the precise tap-vs-hold-vs-rhythmic-squeeze gestures that currently carry three different meanings on the same small surface — a mistimed press could trigger the wrong mode. <strong>Users who are colorblind</strong> would lose the distinction between some of Puff's glow colors (e.g., the lavender focus-mode cue vs. other states), and <strong>neurodivergent users</strong> sensitive to ambiguous or indirect signals might find an expressive "sleepy face" harder to interpret reliably as "time for a break" compared to an explicit label.</p>
+    <p>If our next milestone focused on accessibility, several groups of users would hit real friction with Puff as currently designed. <strong>Blind and low-vision users</strong> would not be able to perceive Puff's core cue, a shift in a small TFT character's eye expression, since it depends entirely on being able to see subtle facial detail at close range. <strong>Deaf and hard-of-hearing users</strong> are less affected by the device itself (Puff is intentionally silent), but would miss any companion-app audio cues we might add later. <strong>Users with limited hand or finger mobility or dexterity</strong> (e.g., arthritis, tremor, limb difference) could struggle with the precise tap-vs-hold-vs-rhythmic-squeeze gestures that currently carry three different meanings on the same small surface, a mistimed press could trigger the wrong mode. <strong>Users who are colorblind</strong> would lose the distinction between some of Puff's glow colors (e.g., the lavender focus-mode cue vs. other states), and <strong>neurodivergent users</strong> sensitive to ambiguous or indirect signals might find an expressive "sleepy face" harder to interpret reliably as "time for a break" compared to an explicit label.</p>
 
     <p>To make Puff accessible to a wider range of people, we'd want to: (1) pair every visual face-state change with a distinct, user-adjustable haptic pattern so the cue doesn't rely on sight at all; (2) make gesture mapping configurable, with an alternative single large button or voice-free switch-access option for anyone who can't reliably distinguish tap/hold/rhythmic-squeeze; (3) choose a glow palette validated against common forms of color-vision deficiency, and never encode a state in color alone; and (4) offer a "plain signal" mode where the face is supplemented by a simple, unambiguous indicator (like a single steady vs. pulsing light) for users who prefer explicit over expressive cues. We'd also want to test the companion app against screen-reader standards (WCAG 2.2 AA) since the Office Passport and streak data currently exist only as a visual mobile interface.</p>
   </section>
@@ -718,9 +721,11 @@ void pulseHaptic() {
 <footer class="site-footer">
   <div class="site-footer__inner">
     <div class="site-footer__brand">
-      <span class="sidebar__dot" aria-hidden="true"></span>
-      <span>Puff</span>
-      <p>A silent desk companion. SI 612 Final Project, Fall 2026.</p>
+      <div class="site-footer__logo">
+        <span class="sidebar__dot" aria-hidden="true"></span>
+        <span>Puff</span>
+      </div>
+      <p>A silent desk companion</p>
     </div>
     <nav class="site-footer__links" aria-label="Footer navigation">
       <a href="#home">Home</a>
