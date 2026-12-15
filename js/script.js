@@ -110,7 +110,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const track = document.getElementById('featureTrack');
   const prevBtn = document.getElementById('featurePrev');
   const nextBtn = document.getElementById('featureNext');
-  const statusEl = document.getElementById('featureCarouselStatus');
 
   if (carousel && track && prevBtn && nextBtn) {
     const cards = Array.from(track.children);
@@ -133,21 +132,18 @@ document.addEventListener('DOMContentLoaded', () => {
       track.style.transform = `translateX(-${offset}px)`;
       prevBtn.disabled = currentIndex === 0;
       nextBtn.disabled = currentIndex >= maxIndex;
-
-      if (statusEl) {
-        const start = currentIndex + 1;
-        const end = Math.min(currentIndex + visible, cards.length);
-        statusEl.textContent = `Showing ${start}–${end} of ${cards.length}`;
-      }
     }
 
     prevBtn.addEventListener('click', () => {
-      currentIndex -= 1;
+      const visible = getVisibleCount();
+      currentIndex = Math.max(0, currentIndex - visible);
       updateCarousel();
     });
 
     nextBtn.addEventListener('click', () => {
-      currentIndex += 1;
+      const visible = getVisibleCount();
+      const maxIndex = Math.max(0, cards.length - visible);
+      currentIndex = Math.min(maxIndex, currentIndex + visible);
       updateCarousel();
     });
 

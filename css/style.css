@@ -362,6 +362,15 @@ ul { padding-left: 1.2em; }
   transition: transform .25s var(--ease), box-shadow .25s var(--ease);
 }
 .study-card:hover { transform: translateY(-6px) rotate(-.3deg); box-shadow: var(--shadow); }
+.study-card__img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  margin-bottom: .8rem;
+  display: block;
+  background: var(--cream-deep);
+}
 .study-card h4 { margin-bottom: .3rem; }
 .tag {
   display: inline-block; font-size: .72rem; font-weight: 700;
@@ -438,25 +447,18 @@ ul { padding-left: 1.2em; }
 .feature-carousel__controls {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  margin-bottom: 1rem;
-  gap: 1rem;
-}
-
-.feature-carousel__status {
-  font-size: .85rem;
-  font-weight: 600;
-  color: var(--brown-faint);
+  justify-content: center;
+  margin-top: .25rem;
 }
 
 .feature-carousel__arrows {
   display: flex;
-  gap: .5rem;
+  gap: .75rem;
 }
 
 .carousel-btn {
-  width: 2.5rem;
-  height: 2.5rem;
+  width: 2.6rem;
+  height: 2.6rem;
   border-radius: 50%;
   border: 2px solid var(--orange-deep);
   background: var(--paper);
@@ -485,8 +487,9 @@ ul { padding-left: 1.2em; }
 
 .feature-carousel__viewport {
   overflow: hidden;
-  width: 100%;
-  padding: .4rem 0 .8rem; /* room for hover lift & shadow */
+  width: calc(100% + 2rem);
+  margin: 0 -1rem;
+  padding: 0.75rem 1rem 1.75rem;
 }
 
 .feature-grid {
@@ -503,15 +506,15 @@ ul { padding-left: 1.2em; }
   border-radius: var(--radius);
   padding: 1.5rem;
   border: 1px solid var(--line);
-  box-shadow: var(--shadow-sm);
+  box-shadow: 0 2px 8px rgba(74, 47, 28, 0.05);
   display: flex;
   flex-direction: column;
   transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease);
 }
 
 .feature-card:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--shadow);
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(74, 47, 28, 0.08);
   border-color: var(--orange);
 }
 
@@ -573,6 +576,16 @@ ul { padding-left: 1.2em; }
 
 /* ---------- Prototype gallery ---------- */
 .proto-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin: 1.8rem 0; }
+.proto-gallery__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+  display: block;
+  background: var(--cream-deep);
+}
 .component-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; margin-top: 1.5rem; }
 .component { background: var(--paper); border-radius: var(--radius); padding: 1.2rem; border: 1px solid var(--line); border-top: 3px solid var(--yellow); }
 .component h5 { margin-bottom: .3rem; }
@@ -593,26 +606,20 @@ ul { padding-left: 1.2em; }
 
 /* ---------- Diagram ---------- */
 .diagram-wrap {
-  background: var(--paper); 
-  border: 1px solid var(--line); 
+  background: var(--paper);
+  border: 1px solid var(--line);
   border-radius: var(--radius);
-  padding: 1.4rem; 
-  overflow-x: auto; 
+  padding: 1.4rem;
   max-width: 100%;
   margin-top: 1.5rem;
 }
-.architecture-diagram { width: 100%; min-width: 760px; height: auto; }
-.diagram-box { fill: var(--cream-deep); stroke: var(--orange); stroke-width: 1.5; }
-.diagram-box--person { fill: var(--yellow-soft); stroke: var(--orange-deep); }
-.diagram-box--core { fill: var(--yellow-soft); stroke: var(--orange-deep); stroke-width: 2; }
-.diagram-box--inner { fill: #fff; }
-.diagram-title { font-family: var(--font-body); font-size: 13px; font-weight: 700; fill: var(--brown); }
-.diagram-sub { font-family: var(--font-body); font-size: 11px; fill: var(--brown-soft); }
-.diagram-sub2 { font-family: var(--font-body); font-size: 10px; font-weight: 700; fill: var(--orange-deep); letter-spacing: .05em; }
-.diagram-mini { font-family: var(--font-body); font-size: 9.5px; fill: var(--brown-faint); }
-.diagram-line { stroke: var(--brown-soft); stroke-width: 1.4; }
-.diagram-line--dual { stroke-dasharray: 4 3; }
-.diagram-border-line { fill: var(--orange); opacity: .4; }
+.architecture-diagram { 
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-sm); 
+}
 
 /* ---------- Reflection ---------- */
 .reflection-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-top: 1.8rem; }

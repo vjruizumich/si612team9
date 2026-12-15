@@ -42,7 +42,6 @@
   </ul>
   <div class="sidebar__footer">
     <p>SI 612 · Final Report</p>
-    <p>Dec 2026</p>
   </div>
 </nav>
 
@@ -110,19 +109,19 @@
 
     <div class="study-row">
       <div class="study-card reveal">
-        <div class="placeholder placeholder--sm" data-placeholder="Survey image"><div class="placeholder__icon">📝</div><small>assets/images/study-survey.jpg</small></div>
+        <img class="study-card__img" src="assets/images/study-survey.png" alt="Online survey results and questions on workplace fatigue and break habits">
         <h4>Survey</h4>
         <span class="tag">15 professionals</span>
         <p><strong>Asked:</strong> routines, fatigue, breaks, and reminders.</p>
       </div>
       <div class="study-card reveal">
-        <div class="placeholder placeholder--sm" data-placeholder="Diary study image"><div class="placeholder__icon">📓</div><small>assets/images/study-diary.jpg</small></div>
+        <img class="study-card__img" src="assets/images/study-diary.png" alt="Online survey results and questions on workplace fatigue and break habits">
         <h4>Diary Study</h4>
         <span class="tag">5 participants · 40 entries</span>
         <p><strong>Captured:</strong> everyday moments and how they felt in the moment.</p>
       </div>
       <div class="study-card reveal">
-        <div class="placeholder placeholder--sm" data-placeholder="User enactment image"><div class="placeholder__icon">🎭</div><small>assets/images/study-enactment.jpg</small></div>
+        <img class="study-card__img" src="assets/images/study-enactment.png" alt="Online survey results and questions on workplace fatigue and break habits">
         <h4>User Enactments</h4>
         <span class="tag">5 participants · 5 scenarios</span>
         <p><strong>Tested:</strong> an early Puff prototype, acted out at a real desk.</p>
@@ -168,14 +167,6 @@
     <p class="section__lede">Puff suggests. You decide. Nothing leaves your desk unless you say so.</p>
 
     <div class="feature-carousel" id="featureCarousel">
-      <div class="feature-carousel__controls">
-        <span class="feature-carousel__status" id="featureCarouselStatus" aria-live="polite">Showing 1–3 of 5</span>
-        <div class="feature-carousel__arrows">
-          <button type="button" class="carousel-btn" id="featurePrev" aria-label="Previous feature cards" disabled>←</button>
-          <button type="button" class="carousel-btn" id="featureNext" aria-label="Next feature cards">→</button>
-        </div>
-      </div>
-
       <div class="feature-carousel__viewport">
         <div class="feature-grid" id="featureTrack">
           <div class="feature-card reveal">
@@ -208,6 +199,13 @@
             <p>Every completed break stamps a personal "Office Passport" and updates a private weekly streak. Rewards mix customization, accessories, and Puff's own changing mood — never a public leaderboard.</p>
             <span class="tag tag--outline">Participants were motivated in different ways</span>
           </div>
+        </div>
+      </div>
+
+      <div class="feature-carousel__controls">
+        <div class="feature-carousel__arrows">
+          <button type="button" class="carousel-btn" id="featurePrev" aria-label="Previous feature cards" disabled>←</button>
+          <button type="button" class="carousel-btn" id="featureNext" aria-label="Next feature cards">→</button>
         </div>
       </div>
     </div>
@@ -247,9 +245,18 @@
     <p class="section__lede">A palm-sized, interactive cardboard prototype paired with a desk cradle and an external break-station dock.</p>
 
     <div class="proto-gallery">
-      <div class="placeholder placeholder--proto reveal" data-placeholder="Prototype photo — push-down cardboard head + TFT eye screen"><div class="placeholder__icon">📷</div><small>assets/images/proto-head.jpg</small></div>
-      <div class="placeholder placeholder--proto reveal" data-placeholder="Prototype photo — glowing cradle / wobble base"><div class="placeholder__icon">📷</div><small>assets/images/proto-glow.jpg</small></div>
-      <div class="placeholder placeholder--proto reveal" data-placeholder="Prototype photo — break-station dock with two Puffs"><div class="placeholder__icon">📷</div><small>assets/images/proto-dock.jpg</small></div>
+      <img
+        class="proto-gallery__img reveal"
+        src="assets/images/proto-head.png"
+        alt="Puff prototype showing the push-down cardboard head and expressive TFT eye display">
+      <img
+        class="proto-gallery__img reveal"
+        src="assets/images/proto-glow.png"
+        alt="Puff prototype showing the glowing cradle and wobble base">
+      <img
+        class="proto-gallery__img reveal"
+        src="assets/images/proto-dock.png"
+        alt="Puff prototype showing the break-station dock with Puff">
     </div>
 
     <div class="component-list">
@@ -299,66 +306,10 @@
     <p>Every part in our components table is common in consumer devices today, so a working version is realistic with off-the-shelf sensors and a small companion app. Calendar times pass from the user's own phone or laptop to Puff over Bluetooth LE, and break history stays on the device — no cloud account, ever.</p>
 
     <div class="diagram-wrap reveal">
-      <svg viewBox="0 0 1000 460" class="architecture-diagram" role="img" aria-label="Puff system architecture diagram">
-        <defs>
-          <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8a5a36"/></marker>
-        </defs>
-        <rect x="20" y="20" width="200" height="70" rx="12" class="diagram-box diagram-box--outer"/>
-        <text x="120" y="48" class="diagram-title" text-anchor="middle">Calendar</text>
-        <text x="120" y="68" class="diagram-sub" text-anchor="middle">Google / Outlook</text>
-
-        <circle cx="500" cy="55" r="34" class="diagram-box diagram-box--person"/>
-        <text x="500" y="60" class="diagram-title" text-anchor="middle">Office Worker</text>
-
-        <rect x="770" y="20" width="210" height="70" rx="12" class="diagram-box diagram-box--outer"/>
-        <text x="875" y="48" class="diagram-title" text-anchor="middle">Teammate's Puff</text>
-        <text x="875" y="68" class="diagram-sub" text-anchor="middle">glows in sync, opt-in</text>
-
-        <rect x="40" y="200" width="230" height="160" rx="14" class="diagram-box diagram-box--inner"/>
-        <text x="155" y="228" class="diagram-title" text-anchor="middle">Your Phone / Laptop</text>
-        <text x="155" y="256" class="diagram-sub" text-anchor="middle">Companion app:</text>
-        <text x="155" y="276" class="diagram-sub" text-anchor="middle">Office Passport, streak</text>
-        <text x="155" y="304" class="diagram-sub" text-anchor="middle">Activity signal (2031):</text>
-        <text x="155" y="324" class="diagram-sub" text-anchor="middle">typing-pause detection</text>
-
-        <rect x="370" y="190" width="260" height="180" rx="14" class="diagram-box diagram-box--core"/>
-        <text x="500" y="218" class="diagram-title" text-anchor="middle">Puff · Desk Companion</text>
-        <text x="430" y="250" class="diagram-sub2" text-anchor="middle">SENSE</text>
-        <text x="430" y="270" class="diagram-mini" text-anchor="middle">Pressure sensor</text>
-        <text x="430" y="286" class="diagram-mini" text-anchor="middle">Motion sensor</text>
-        <text x="500" y="250" class="diagram-sub2" text-anchor="middle">THINK</text>
-        <text x="500" y="270" class="diagram-mini" text-anchor="middle">Microcontroller</text>
-        <text x="500" y="286" class="diagram-mini" text-anchor="middle">On-device timing</text>
-        <text x="572" y="250" class="diagram-sub2" text-anchor="middle">EXPRESS</text>
-        <text x="572" y="270" class="diagram-mini" text-anchor="middle">Screen face</text>
-        <text x="572" y="286" class="diagram-mini" text-anchor="middle">LED + wobble</text>
-        <text x="500" y="345" class="diagram-sub" text-anchor="middle">docks →</text>
-
-        <rect x="730" y="200" width="250" height="160" rx="14" class="diagram-box diagram-box--inner"/>
-        <text x="855" y="228" class="diagram-title" text-anchor="middle">Home Cradle + Break Dock</text>
-        <text x="855" y="256" class="diagram-sub" text-anchor="middle">Cradle: charges, glows in</text>
-        <text x="855" y="274" class="diagram-sub" text-anchor="middle">focus mode; lift = start break</text>
-        <text x="855" y="300" class="diagram-sub" text-anchor="middle">Dock: detects a nearby Puff</text>
-
-        <line x1="120" y1="90" x2="150" y2="200" class="diagram-line" marker-end="url(#arrow)"/>
-        <text x="90" y="150" class="diagram-mini">the only</text>
-        <text x="90" y="164" class="diagram-mini">outside input</text>
-
-        <line x1="470" y1="85" x2="460" y2="190" class="diagram-line" marker-end="url(#arrow)"/>
-        <text x="420" y="150" class="diagram-mini">sees face + glow</text>
-        <line x1="530" y1="190" x2="530" y2="85" class="diagram-line" marker-end="url(#arrow)"/>
-        <text x="545" y="150" class="diagram-mini">squeezes / carries</text>
-
-        <line x1="270" y1="280" x2="370" y2="280" class="diagram-line diagram-line--dual" marker-end="url(#arrow)"/>
-        <text x="300" y="268" class="diagram-mini">Bluetooth LE</text>
-
-        <line x1="630" y1="280" x2="730" y2="280" class="diagram-line" marker-end="url(#arrow)"/>
-        <line x1="855" y1="90" x2="855" y2="200" class="diagram-line" marker-end="url(#arrow)"/>
-        <text x="870" y="150" class="diagram-mini">glow sync (opt-in)</text>
-
-        <rect x="30" y="400" width="940" height="2" class="diagram-border-line"/>
-        <text x="500" y="430" class="diagram-sub" text-anchor="middle">Your break data never leaves this boundary — no cloud account, nothing shared with managers</text>
-      </svg>
+      <img
+        src="assets/images/architecture-diagram.png"
+        alt="Puff system architecture diagram showing Calendar input to the companion app, Bluetooth LE connection to Puff's sensors, microcontroller, and expressive face/LED/wobble outputs, plus Home Cradle and Break Dock interactions"
+        class="architecture-diagram">
     </div>
     <p class="caption">Full-resolution version of this diagram is included in the <a href="#appendix">Appendix</a>.</p>
   </section>
@@ -410,20 +361,24 @@
           <li><a href="docs/[M3]-Experience-Prototyping-Results-&-Demo-Plans.pdf">[M3] Experience Prototyping Results &amp; Demo Plans</a></li>
           <li><a href="docs/[M4]-Prototype-Presentation-and-Final-Demo.pdf">[M4] Prototype, Presentation &amp; Final Demo</a></li>
           <li><a href="docs/[M4]-Demo-Script.pdf">[M4] Live Demo Script</a></li>
+          <li><a href="docs/[M4]-Prototype-Presentation-and-Final-Demo.pdf">[M4] Prototype, Presentation &amp; Final Demo</a></li>
         </ul>
       </div>
       <div class="appendix-card reveal">
-        <h4>High-level architecture diagram</h4>
+        <h4>Architecture Diagram</h4>
         <p>See the full diagram in the <a href="#proposal">Ideal System Proposal</a> section above, or download it standalone:</p>
-        <a class="btn btn--small" href="assets/images/architecture-diagram.svg">Download diagram (SVG)</a>
+        <a class="btn btn--ghost btn--small" href="assets/images/architecture-diagram.png" download>Download Diagram</a>
       </div>
       <div class="appendix-card appendix-card--wide reveal">
         <h4>Milestone 4 code</h4>
         <p>Microcontroller logic for Puff's five-state loop (Working → Ready for Pause → Invitation → Break in Progress → Return), driving the TFT eye states and wobble/light cues from the mechanical key-switch input. Replace this block with your actual firmware/sketch.</p>
+        <ul class="link-list">
+          <li><a href="https://drive.google.com/drive/folders/14jizxji3YaWdQrltLVYRJbJav0lrw_k8?usp=sharing">View Puff_code_1 Folder</a></li>
+        </ul>
         <details class="code-toggle">
           <summary class="code-toggle__btn">
-            <span class="code-toggle__label-closed">Show firmware code</span>
-            <span class="code-toggle__label-open">Hide firmware code</span>
+            <span class="code-toggle__label-closed">View Puff_code_1.cpp Code</span>
+            <span class="code-toggle__label-open">Hide Puff_code_1.cpp Code</span>
           </summary>
           <pre class="code-block"><code>
 /*
